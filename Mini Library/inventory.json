@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1772500988,
+        "judul": "Buku Cerita Anak terintegrasi Nilai Multikultural",
+        "nama": "Dr. Wawan Hermawan, M.Pd.",
+        "foto": "https://wawasanilmu.co.id/wp-content/uploads/2023/12/mockup-2.jpg",
+        "kategori": "Fiksi",
+        "status": "Fiksi"
+    },
+    {
+        "id": 1772502227,
+        "judul": "Matematika SMS/MA Kelas XII",
+        "nama": "Iman Santoso",
+        "foto": "https://cdn.eurekabookhouse.com/ebh/product/all/0045100500_Matematika_SMA_XII.jpg",
+        "kategori": "Pelajaran",
+        "status": "Dipinjam"
+    },
+    {
+        "id": 1772502996,
+        "judul": "Biografi B.J Habibie",
+        "nama": "A. Makmur Makka",
+        "foto": "https://cdn-web.ruangguru.com/landing-pages/assets/hs/buku%20biografi.jpg",
+        "kategori": "Nonfiksi",
+        "status": "Tersedia"
+    }
+]
